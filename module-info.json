@@ -1,9 +1,12 @@
 {
-    "date": "2024-01-22 15:13:29",
+    "date": "2026-04-09 12:19:16",
     "name": "ProjectManagement",
     "format": "json",
     "files": ["ProjectManagement.json"],
-    "repository": {"origin": {"uri": "https://github.com/simplicitesoftware/module_project_management.git"}},
+    "repository": {"origin": {
+        "uri": "https://github.com/simplicitesoftware/module_project_management.git",
+        "branch": "6.3"
+    }},
     "version": "0.1",
-    "platform": "5.3.27-preview"
+    "platform": "6.3.7"
 }

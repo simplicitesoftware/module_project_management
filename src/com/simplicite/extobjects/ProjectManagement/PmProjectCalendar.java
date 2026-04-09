@@ -121,7 +121,7 @@ public class PmProjectCalendar extends ExternalObject { // or com.simplicite.web
 				
 			}
 			// add all js and css for fullCalendar in current user lang
-			addFullCalendar(getGrant().getLang());
+			addFullCalendar();
 			legend ="<tr><th colspan=\""+nbStatus+"\">"+displayTsk+"</th><th colspan=\"2\">"+displayVrs+"</th></tr>"+"<tr>"+legend+"</tr>";
 			// ctn is the "div.extern-content" to fill on UI
 			return javascript(getName() + ".render(ctn,"+events.toString()+", '"+legend+"');");
